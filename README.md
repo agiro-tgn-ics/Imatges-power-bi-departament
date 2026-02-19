@@ -1,0 +1,1 @@
+# Imatges-power-bi-departament
